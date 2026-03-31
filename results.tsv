@@ -1,0 +1,11 @@
+experiment_id	date_started	date_ended	page	change_description	metric	baseline_value	result_value	delta	status	notes
+001	2026-04-01		homepage	Add structured data (Organization + LocalBusiness schema)	Google Rich Results eligibility	0	-	-	pending	See seo/structured-data.json
+002	2026-04-01		all pages	Optimize meta tags (title + description) for all key pages	CTR from Google Search	-	-	-	pending	See seo/meta-tags.html
+003	2026-04-01		homepage	Add client logo social proof bar below hero	Bounce rate	-	-	-	pending	See cro/cta-components.html
+004	2026-04-07		homepage	Test hero CTA copy: "Start a Project" vs current	CTA click-through rate	-	-	-	pending	A/B test
+005	2026-04-14		service pages	Add mid-page inline CTA to all service pages	Form submissions per page	-	-	-	pending
+006	2026-04-21		contact	Reduce form to 3 fields (name, email, message)	Form completion rate	-	-	-	pending
+007	2026-05-01		brand-strategy	Add FAQ schema + visible FAQ section	Organic impressions	-	-	-	pending	See seo/structured-data.json
+008	2026-05-07		work pages	Add quantified results strip to case studies	Contact form submissions	-	-	-	pending	See cro/cta-components.html
+009	2026-05-14		all pages	Core Web Vitals optimization (images, LCP, CLS)	LCP score	-	-	-	pending
+010	2026-05-21		navigation	Add "Start a Project" CTA to nav bar	Nav CTA click rate	-	-	-	pending

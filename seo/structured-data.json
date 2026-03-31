@@ -1,0 +1,368 @@
+{
+  "_comment": "ONETOO.com.au - Schema.org Structured Data (JSON-LD). Add each block to the <head> of the corresponding page in Webflow via custom code.",
+
+  "homepage": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.onetoo.com.au/#organization",
+        "name": "ONETOO",
+        "alternateName": "ONETOO Creative Agency",
+        "url": "https://www.onetoo.com.au",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.onetoo.com.au/images/onetoo-logo.svg",
+          "width": 300,
+          "height": 60
+        },
+        "image": "https://www.onetoo.com.au/images/onetoo-og.jpg",
+        "description": "ONETOO is a Melbourne-based branding and design agency specialising in brand strategy, web design, Webflow development, and Shopify eCommerce. Located on the Mornington Peninsula.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "18 Progress Street",
+          "addressLocality": "Mornington",
+          "addressRegion": "VIC",
+          "postalCode": "3931",
+          "addressCountry": "AU"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -38.2178,
+          "longitude": 145.0382
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Melbourne"
+          },
+          {
+            "@type": "State",
+            "name": "Victoria"
+          },
+          {
+            "@type": "Country",
+            "name": "Australia"
+          }
+        ],
+        "serviceArea": {
+          "@type": "GeoCircle",
+          "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": -37.8136,
+            "longitude": 144.9631
+          },
+          "geoRadius": "100 km"
+        },
+        "sameAs": [
+          "https://www.instagram.com/onetoo.agency/",
+          "https://www.linkedin.com/company/onetoo/",
+          "https://webflow.com/@onetoo"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "url": "https://www.onetoo.com.au/contact",
+          "availableLanguage": "English"
+        },
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Mornington Peninsula, Victoria, Australia"
+        },
+        "knowsAbout": [
+          "Brand Strategy",
+          "Branding & Identity Design",
+          "Web Design",
+          "Webflow Development",
+          "Shopify Development",
+          "UX/UI Design",
+          "Digital Marketing",
+          "SEO",
+          "Google Ads"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.onetoo.com.au/#website",
+        "url": "https://www.onetoo.com.au",
+        "name": "ONETOO",
+        "description": "Branding + Design Agency, Melbourne",
+        "publisher": {
+          "@id": "https://www.onetoo.com.au/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://www.onetoo.com.au/search?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.onetoo.com.au/#webpage",
+        "url": "https://www.onetoo.com.au",
+        "name": "Branding + Design Agency, Melbourne – ONETOO",
+        "isPartOf": {
+          "@id": "https://www.onetoo.com.au/#website"
+        },
+        "about": {
+          "@id": "https://www.onetoo.com.au/#organization"
+        },
+        "description": "ONETOO is a Melbourne branding and design agency. We craft brand strategies, design identities, and build Webflow & Shopify websites that define industries and convert audiences."
+      }
+    ]
+  },
+
+  "services_page": {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "ONETOO Services",
+    "url": "https://www.onetoo.com.au/services",
+    "numberOfItems": 6,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+          "@type": "Service",
+          "name": "Brand Strategy",
+          "description": "Discovery, research, workshops, and strategic brand positioning to clarify your purpose and connect with your audience.",
+          "provider": {"@id": "https://www.onetoo.com.au/#organization"},
+          "url": "https://www.onetoo.com.au/brand-strategy",
+          "areaServed": "Australia"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+          "@type": "Service",
+          "name": "Branding & Identity",
+          "description": "Logo design, colour palettes, typography, imagery, personality, tone of voice, and brand positioning for Melbourne businesses.",
+          "provider": {"@id": "https://www.onetoo.com.au/#organization"},
+          "url": "https://www.onetoo.com.au/services",
+          "areaServed": "Australia"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "item": {
+          "@type": "Service",
+          "name": "Webflow Web Design & Development",
+          "description": "Custom Webflow websites with CMS design and development. Premium Webflow Partner Agency in Australia.",
+          "provider": {"@id": "https://www.onetoo.com.au/#organization"},
+          "url": "https://www.onetoo.com.au/webflow-agency-australia",
+          "areaServed": "Australia"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "item": {
+          "@type": "Service",
+          "name": "Shopify eCommerce Design & Development",
+          "description": "Custom Shopify websites, integrations with Klaviyo, Airwallex, MailChimp, and Gorgias. Expert Shopify Partner Agency in Melbourne.",
+          "provider": {"@id": "https://www.onetoo.com.au/#organization"},
+          "url": "https://www.onetoo.com.au/shopify-partner-agency-melbourne",
+          "areaServed": "Australia"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Service",
+          "name": "UX/UI Design",
+          "description": "User experience research, testing, and interface design focused on meaningful and relevant digital experiences.",
+          "provider": {"@id": "https://www.onetoo.com.au/#organization"},
+          "url": "https://www.onetoo.com.au/services",
+          "areaServed": "Australia"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "item": {
+          "@type": "Service",
+          "name": "Digital Marketing (SEO & Google Ads)",
+          "description": "Search engine optimisation, Google Ads management, keyword research, ad copywriting, and conversion rate optimisation.",
+          "provider": {"@id": "https://www.onetoo.com.au/#organization"},
+          "url": "https://www.onetoo.com.au/services",
+          "areaServed": "Australia"
+        }
+      }
+    ]
+  },
+
+  "local_business": {
+    "_comment": "Add this to the homepage or contact page for local SEO / Google Maps visibility",
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "ONETOO",
+    "image": "https://www.onetoo.com.au/images/onetoo-og.jpg",
+    "url": "https://www.onetoo.com.au",
+    "telephone": "",
+    "priceRange": "$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "18 Progress Street",
+      "addressLocality": "Mornington",
+      "addressRegion": "VIC",
+      "postalCode": "3931",
+      "addressCountry": "AU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -38.2178,
+      "longitude": 145.0382
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "aggregateRating": {
+      "_comment": "Add actual rating data from Google Business Profile",
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "10"
+    }
+  },
+
+  "breadcrumb_services": {
+    "_comment": "Add to each service page for breadcrumb rich results in Google",
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.onetoo.com.au"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Services",
+        "item": "https://www.onetoo.com.au/services"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "{Service Name}",
+        "item": "https://www.onetoo.com.au/{service-slug}"
+      }
+    ]
+  },
+
+  "breadcrumb_work": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.onetoo.com.au"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Work",
+        "item": "https://www.onetoo.com.au/work"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "{Project Name}",
+        "item": "https://www.onetoo.com.au/work/{project-slug}"
+      }
+    ]
+  },
+
+  "faq_brand_strategy": {
+    "_comment": "Add to /brand-strategy page for FAQ rich results",
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does brand strategy cost in Melbourne?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Brand strategy and identity projects at ONETOO typically range from $15,000 to $75,000+ depending on scope, complexity, and deliverables. Every project is custom-scoped to match your business needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is included in a brand strategy project?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our brand strategy process includes Discovery & Research (exploring your business, category, and audience), collaborative Workshops (aligning on vision, purpose, and positioning), and Brand Strategy development (building the insight, language, and tools to guide your brand)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does a branding project take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A typical brand strategy and identity project takes 6-12 weeks depending on scope. This includes research, workshops, strategy development, identity design, and brand guidelines."
+        }
+      }
+    ]
+  },
+
+  "faq_webflow": {
+    "_comment": "Add to /webflow-agency-australia page for FAQ rich results",
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why choose Webflow for my website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Webflow combines the design flexibility of custom code with an intuitive visual editor, enabling faster development, easier content management, and built-in hosting with excellent performance. ONETOO is an expert Webflow Partner Agency with award-winning Webflow websites."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a Webflow website cost in Australia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Webflow website projects vary based on complexity, number of pages, CMS requirements, and custom functionality. Contact ONETOO for a custom quote tailored to your business needs."
+        }
+      }
+    ]
+  },
+
+  "faq_shopify": {
+    "_comment": "Add to /shopify-partner-agency-melbourne page for FAQ rich results",
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What Shopify integrations does ONETOO support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "As expert Shopify Partners, we integrate with Klaviyo for email marketing, Airwallex for payments, MailChimp for marketing automation, Gorgias for customer support, and many other tools to build a complete eCommerce ecosystem."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you build custom Shopify themes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, ONETOO designs and develops fully custom Shopify themes tailored to your brand identity and optimised for conversion. We don't use off-the-shelf templates."
+        }
+      }
+    ]
+  }
+}
